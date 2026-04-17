@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Birbal — India's multilingual AI foundation model. 22 languages. Image, audio, and text. Built from scratch.">
+  <title>Birbal | India's Multilingual AI Foundation Model</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── Topbar ── -->
+  <div class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="#top" aria-label="Birbal home">
+        <img class="brand-icon" src="public/icons/icon.png" alt="Birbal" width="38" height="38">
+        <div>Birbal</div>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" onclick="this.classList.toggle('open');this.setAttribute('aria-expanded',this.classList.contains('open'))">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#audience">Who It's For</a>
+        <a href="#market">Market</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </div>
+
+  <main class="shell">
+
+    <!-- ══════════════════════════════════════════
+         HERO
+    ══════════════════════════════════════════ -->
+    <section class="hero" id="top">
+      <div class="eyebrow">Foundation Model · 22 Indian Languages</div>
+      <h1>India's Multilingual AI Foundation Model</h1>
+      <p class="hero-sub">
+        <strong>Birbal 1</strong> is a foundation model built from scratch for India.
+        It understands <strong>image, audio, and text</strong> across all
+        <strong>22 scheduled Indian languages</strong> — natively, not translated.
+      </p>
+
+      <div class="stat-strip" aria-label="Key numbers">
+        <div class="stat-pill"><strong>Foundation Model</strong><br><span>Built from scratch</span></div>
+        <div class="stat-pill"><strong>22 Languages</strong><br><span>All scheduled languages</span></div>
+        <div class="stat-pill"><strong>3 Modalities</strong><br><span>Image, audio, text</span></div>
+        <div class="stat-pill"><strong>128K Context</strong><br><span>Long-document ready</span></div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         FEATURES
+    ══════════════════════════════════════════ -->
+    <section class="panel" id="features">
+      <span class="label">Features</span>
+      <h2>One model. Three modalities. Twenty-two languages.</h2>
+      <p class="section-body">
+        Birbal 1 is not an English model adapted for India. It was trained from the ground up on Indian data with a vocabulary purpose-built for Indic scripts. Every language and every modality is a first-class citizen.
+      </p>
+
+      <div class="feature-grid cols-3">
+        <article class="card">
+          <span class="icon">📝</span>
+          <h3>Text</h3>
+          <p>Conversation, reasoning, summarisation, translation, and question answering across all 22 languages in native script and romanised form.</p>
+        </article>
+        <article class="card">
+          <span class="icon">🎙️</span>
+          <h3>Audio</h3>
+          <p>Natively understands spoken Indian languages including code-switching, regional dialects, and telephony-grade audio. No separate ASR pipeline.</p>
+        </article>
+        <article class="card">
+          <span class="icon">�️</span>
+          <h3>Image</h3>
+          <p>Reads handwritten documents, printed forms, charts, government IDs, exam papers, and medical reports in Indic scripts.</p>
+        </article>
+      </div>
+
+      <div class="feature-grid cols-3" style="margin-top: 16px;">
+        <article class="card">
+          <h3>22 Language Support</h3>
+          <p>Every language scheduled under the 8th Schedule of the Constitution — including Santali, Manipuri, Dogri, and Sindhi that most models ignore.</p>
+        </article>
+        <article class="card">
+          <h3>128K Indic Vocabulary</h3>
+          <p>Purpose-built tokenizer for Indic scripts. Target fertility ≤1.8 tokens per word — dramatically more efficient than English-first tokenizers.</p>
+        </article>
+        <article class="card">
+          <h3>Trained in India</h3>
+          <p>Built entirely on Indian compute infrastructure. No data leaves India. Designed for data residency and compliance from day one.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         AUDIENCE — Individuals / Business / Public Sector
+    ══════════════════════════════════════════ -->
+    <section class="panel" id="audience">
+      <span class="label">Who It's For</span>
+      <h2>Birbal for everyone who builds in India.</h2>
+      <p class="section-body">
+        Whether you're a developer, a business, or a government body — Birbal 1 gives you AI that actually speaks your users' language.
+      </p>
+
+      <div class="audience-grid">
+        <article class="audience-card">
+          <span class="icon">🧑‍💻</span>
+          <h3>Birbal for Individuals</h3>
+          <p>Developers, researchers, and creators who need a multilingual AI that works in their mother tongue.</p>
+          <ul>
+            <li>Build apps in any of 22 Indian languages</li>
+            <li>Summarise, translate, and reason in native script</li>
+            <li>Understand audio and images in Indic context</li>
+            <li>Fine-tune on your own data with standard tooling</li>
+          </ul>
+        </article>
+        <article class="audience-card">
+          <span class="icon">🏢</span>
+          <h3>Birbal for Business</h3>
+          <p>Companies serving Indian customers who need AI that handles real Indian languages at production scale.</p>
+          <ul>
+            <li>Customer support in regional languages</li>
+            <li>Document processing across Indic scripts</li>
+            <li>Voice AI for call centres and IVR systems</li>
+            <li>Data stays in India — DPDP-ready architecture</li>
+          </ul>
+        </article>
+        <article class="audience-card">
+          <span class="icon">🏛️</span>
+          <h3>Birbal for Public Sector</h3>
+          <p>Government bodies and public institutions that serve citizens in every state language.</p>
+          <ul>
+            <li>Citizen services in local languages</li>
+            <li>Policy document analysis and translation</li>
+            <li>Grievance resolution across language barriers</li>
+            <li>Sovereign infrastructure — no foreign dependency</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         MARKET
+    ══════════════════════════════════════════ -->
+    <section class="panel" id="market">
+      <span class="label">Market</span>
+      <h2>India needs AI that speaks Indian languages.</h2>
+      <p class="section-body">
+        India is the world's largest non-English-speaking digital population. Every AI model serving India today was built elsewhere, for someone else, in someone else's language. That gap is structural — and Birbal is built to close it.
+      </p>
+
+      <div class="market-stats">
+        <div class="market-stat">
+          <div class="number accent">1.4B+</div>
+          <p>People in India, most of whom don't speak English as a primary language</p>
+        </div>
+        <div class="market-stat">
+          <div class="number accent-2">22</div>
+          <p>Scheduled languages, each with millions of native speakers</p>
+        </div>
+        <div class="market-stat">
+          <div class="number accent-3">800M+</div>
+          <p>Internet users — the largest connected population after China</p>
+        </div>
+      </div>
+
+      <div class="feature-grid cols-3" style="margin-top: 16px;">
+        <article class="card">
+          <h3>Underserved Languages</h3>
+          <p>Languages like Santali, Manipuri, Dogri, and Sindhi have near-zero representation in global AI. Birbal gives them first-class support.</p>
+        </article>
+        <article class="card">
+          <h3>Regulatory Tailwinds</h3>
+          <p>India's DPDP Act and data localisation requirements make sovereign AI infrastructure a compliance necessity, not just a preference.</p>
+        </article>
+        <article class="card">
+          <h3>Growing Compute</h3>
+          <p>Indian GPU cloud capacity is scaling fast. Domestic infrastructure now makes training foundation models inside India viable at scale.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         FAQ
+    ══════════════════════════════════════════ -->
+    <section class="panel" id="faq">
+      <span class="label">FAQ</span>
+      <h2>Common questions.</h2>
+
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>What is Birbal?</summary>
+          <p class="faq-answer">Birbal 1 is a multilingual AI foundation model built from scratch for India. It supports all 22 scheduled Indian languages and works across three modalities — text, audio, and image.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>How is Birbal different from other multilingual models?</summary>
+          <p class="faq-answer">Most multilingual models are English-first and adapted for other languages after the fact. Birbal was built natively for Indian languages with a purpose-built 128K-token vocabulary designed for Indic scripts. It was never a Western model with an Indic layer on top.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Which languages does Birbal support?</summary>
+          <p class="faq-answer">All 22 languages scheduled under the 8th Schedule of the Indian Constitution — including underserved languages like Santali, Manipuri, Dogri, and Sindhi that most other models ignore entirely.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>What modalities does Birbal support?</summary>
+          <p class="faq-answer">Birbal 1 handles three modalities: text (conversation, reasoning, translation), audio (speech understanding, dialect support), and image (document reading, form processing, visual understanding) — all in Indian languages.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Where is the data stored and processed?</summary>
+          <p class="faq-answer">All training and inference runs on Indian compute infrastructure. No data leaves India. Birbal is designed for data residency and DPDP compliance from day one.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Who is Birbal for?</summary>
+          <p class="faq-answer">Birbal serves three audiences: individuals (developers, researchers, creators), businesses (companies serving Indian customers), and the public sector (government bodies and institutions serving citizens in local languages).</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Can I fine-tune Birbal on my own data?</summary>
+          <p class="faq-answer">Yes. Birbal loads with standard tooling. You can fine-tune it on your domain data using familiar workflows — no custom code required.</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>Is Birbal a wrapper around an existing model?</summary>
+          <p class="faq-answer">No. Birbal 1 is trained from scratch — not adapted, not fine-tuned, not distilled from a foreign model. The architecture, vocabulary, and weights are built ground-up for Indian languages.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ── Footer ── -->
+    <footer class="footer">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img class="brand-icon" src="public/icons/icon.png" alt="Birbal" width="38" height="38">
+          <span>Birbal</span>
+        </div>
+        <div class="footer-nav">
+          <div class="footer-col">
+            <h4>Product</h4>
+            <a href="#features">Features</a>
+            <a href="#audience">Who It's For</a>
+            <a href="#market">Market</a>
+            <a href="#faq">FAQ</a>
+          </div>
+          <div class="footer-col">
+            <h4>Legal</h4>
+            <a href="pages/terms.html">Terms</a>
+            <a href="pages/privacy.html">Privacy</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Birbal. India's multilingual AI foundation model.</span>
+      </div>
+    </footer>
+  </main>
+
+</body>
+<script src="script.js"></script>
+</html>
